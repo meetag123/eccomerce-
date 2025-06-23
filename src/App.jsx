@@ -6,6 +6,7 @@ import Cart from "./component/Cart";
 import Favourite from "./component/Favourite";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import PaymentSuccess from "./component/PaymentSuccess";
 
 
 const App = () => {
@@ -18,6 +19,7 @@ const App = () => {
           <Route path="/" element={<ProductDetail />} />
           <Route path="/cart" element={<Cart/>} />
           <Route path="/fav" element={<Favourite/>} />
+          <Route path="/paymentsuccess" element={<PaymentSuccess />} />
         </Routes>
       </Router>
     </>

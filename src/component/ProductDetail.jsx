@@ -57,7 +57,7 @@ const ProductDetail = () => {
             <h2 className="mb-2 text-lg font-semibold text-gray-800 line-clamp-2">
               {product.title}
             </h2>
-            <p className="mb-4 text-sm text-gray-600">${product.price}</p>
+            <p className="mb-4 text-sm text-gray-600">{product.price}</p>
 
             <div className="flex justify-between gap-2 mt-auto">
               <button

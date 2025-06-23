@@ -1,43 +1,4 @@
-// import React from 'react';
-// import { Link } from 'react-router-dom';
 
-// const Navbar = () => {
-//   return (
-//     <nav className="flex items-center justify-between px-8 py-4 bg-white shadow-md">
-//       <Link
-//         to="/"
-//         className="text-2xl font-bold tracking-wide text-blue-600 transition duration-300 hover:text-blue-800"
-//       >
-//         Infolanze
-//       </Link>
-
-//       <div className="flex items-center space-x-4">
-//         <Link
-//           to="/"
-//           className="px-4 py-2 text-sm font-semibold text-gray-700 transition duration-300 rounded-full hover:bg-blue-50 hover:text-blue-700"
-//         >
-//           Home
-//         </Link>
-
-//         <Link
-//           to="/cart"
-//           className="px-4 py-2 text-sm font-semibold text-white transition duration-300 bg-blue-600 rounded-full hover:bg-blue-700"
-//         >
-//           Add to Cart
-//         </Link>
-
-//         <Link
-//           to="/fav"
-//           className="px-4 py-2 text-sm font-semibold text-blue-600 transition duration-300 border border-blue-600 rounded-full hover:bg-blue-50"
-//         >
-//           Favourites
-//         </Link>
-//       </div>
-//     </nav>
-//   );
-// };
-
-// export default Navbar;
 import React from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ShoppingCart, Heart, Home } from "lucide-react";
